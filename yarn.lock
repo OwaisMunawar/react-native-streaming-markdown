@@ -2273,9 +2273,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@expo/metro-runtime@npm:~57.0.18":
-  version: 57.0.18
-  resolution: "@expo/metro-runtime@npm:57.0.18"
+"@expo/metro-runtime@npm:~57.0.19":
+  version: 57.0.19
+  resolution: "@expo/metro-runtime@npm:57.0.19"
   dependencies:
     "@expo/log-box": "npm:^57.0.5"
     anser: "npm:^1.4.9"
@@ -2291,7 +2291,7 @@ __metadata:
   peerDependenciesMeta:
     react-dom:
       optional: true
-  checksum: 10c0/d9053c4f07b2a518b3ddf51d1b4cce24847cb51c75ce5605cd28a41e68983fafcf4f77755b533fb0bd0f84673db262a9694224c936bcd01820989c994d2af083
+  checksum: 10c0/d86b6c5fdd1231a4ecde2cca55bcbc4bc6a0764bcf113481edb2d3d6e5a2bd88ca2c1c035f194970a55f8d0df7c9d734a5b51a3f05500a1b6494277584b91e19
   languageName: node
   linkType: hard
 
@@ -3035,7 +3035,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@owaismunawar/react-native-streaming-markdown-example@workspace:example"
   dependencies:
-    "@expo/metro-runtime": "npm:~57.0.18"
+    "@expo/metro-runtime": "npm:~57.0.19"
     expo: "npm:~57.0.26"
     expo-clipboard: "npm:~57.0.2"
     expo-status-bar: "npm:~57.0.1"
