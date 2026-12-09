@@ -3060,22 +3060,22 @@ __metadata:
     "@react-native/eslint-config": "npm:0.86.2"
     "@react-native/jest-preset": "npm:0.86.3"
     "@size-limit/preset-small-lib": "npm:^14.3.0"
-    "@testing-library/react-native": "npm:^14.1.0"
+    "@testing-library/react-native": "npm:^14.1.1"
     "@types/jest": "npm:^30.0.0"
-    "@types/node": "npm:^26.6.6"
+    "@types/node": "npm:^26.6.11"
     "@types/react": "npm:^19.2.0"
     del-cli: "npm:^7.0.0"
     eslint: "npm:^9.39.5"
-    eslint-config-prettier: "npm:^10.1.8"
+    eslint-config-prettier: "npm:^10.1.9"
     eslint-plugin-ft-flow: "npm:^3.0.11"
     eslint-plugin-prettier: "npm:^5.5.7"
     jest: "npm:^30.5.2"
-    prettier: "npm:^3.10.1"
+    prettier: "npm:^3.10.2"
     react: "npm:19.2.3"
     react-native: "npm:0.86.3"
     react-native-builder-bob: "npm:^0.43.1"
     size-limit: "npm:^14.3.0"
-    test-renderer: "npm:~1.3.1"
+    test-renderer: "npm:~1.3.2"
     tsx: "npm:^4.23.15"
     typescript: "npm:^6.0.3"
   peerDependencies:
@@ -3698,9 +3698,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@testing-library/react-native@npm:^14.1.0":
-  version: 14.1.0
-  resolution: "@testing-library/react-native@npm:14.1.0"
+"@testing-library/react-native@npm:^14.1.1":
+  version: 14.1.1
+  resolution: "@testing-library/react-native@npm:14.1.1"
   dependencies:
     jest-matcher-utils: "npm:^30.4.1"
     picocolors: "npm:^1.1.1"
@@ -3714,7 +3714,7 @@ __metadata:
   peerDependenciesMeta:
     jest:
       optional: true
-  checksum: 10c0/620129d24659d306d9fc7f3d8bf2674dfd7b25ace530b7f83408a268cbd78108a097d557db9474a7b1ea5a7ac2319e21078486826d9cde9a0560971b5e399ce2
+  checksum: 10c0/0d6a2e009244bc7e172772efe7810b8502e276509e7c14ea9b126834a965e75b17a9eb92899f7ed46eba714141942d5e12fd8bb35ad0b6a5e961c4bc3e2c82ce
   languageName: node
   linkType: hard
 
@@ -3835,12 +3835,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^26.6.6":
-  version: 26.6.6
-  resolution: "@types/node@npm:26.6.6"
+"@types/node@npm:^26.6.11":
+  version: 26.6.11
+  resolution: "@types/node@npm:26.6.11"
   dependencies:
     undici-types: "npm:~8.9.0"
-  checksum: 10c0/5cb63f644f6e85a257a9cd2403cbcbe196760e2a35fd3ec9fb8b5cff663e14cc832b198cc17b53f870a2e30900ed45a1fb3f53e6589aba26b8e8c484aa672053
+  checksum: 10c0/9771f1140557ee98f65de05fdc50a4da8d0e602bbbedf206b41f679f95fb52c9a39d854ad813dc3e4f1fb9a4c22f1b4d324607eb299670c515d3ab093701e815
   languageName: node
   linkType: hard
 
@@ -5907,14 +5907,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-prettier@npm:^10.1.8":
-  version: 10.1.8
-  resolution: "eslint-config-prettier@npm:10.1.8"
+"eslint-config-prettier@npm:^10.1.9":
+  version: 10.1.9
+  resolution: "eslint-config-prettier@npm:10.1.9"
   peerDependencies:
     eslint: ">=7.0.0"
   bin:
     eslint-config-prettier: bin/cli.js
-  checksum: 10c0/e1bcfadc9eccd526c240056b1e59c5cd26544fe59feb85f38f4f1f116caed96aea0b3b87868e68b3099e55caaac3f2e5b9f58110f85db893e83a332751192682
+  checksum: 10c0/e0dc423810f9877f0b72805ba4e166dc11ff801ee1a5d70f20e973aa3279abcfbffa242c248ce63f04e49a4b543aa6849d2f330bb6961b0b745f6a4c7eeaa30c
   languageName: node
   linkType: hard
 
@@ -9886,12 +9886,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:^3.10.1":
-  version: 3.10.1
-  resolution: "prettier@npm:3.10.1"
+"prettier@npm:^3.10.2":
+  version: 3.10.2
+  resolution: "prettier@npm:3.10.2"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10c0/e8c03ea575a30e15afa75a3700e94609050502980d7c906374aea4cf623eef4dce0816100126207e675cc1ed54b7dfce60f02dbee8d61ec27dc69ce5df6c3723
+  checksum: 10c0/827f6f739cf44e9fda5ac2da2cb7da16687c236d92faefa6a4b7d655a6785b5f9d73b319567c4ef8c4626778a8b6a773f2324731b8f1391db83fdb808034b1dc
   languageName: node
   linkType: hard
 
@@ -11193,15 +11193,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"test-renderer@npm:~1.3.1":
-  version: 1.3.1
-  resolution: "test-renderer@npm:1.3.1"
+"test-renderer@npm:~1.3.2":
+  version: 1.3.2
+  resolution: "test-renderer@npm:1.3.2"
   dependencies:
     "@types/react-reconciler": "npm:~0.34.0"
     react-reconciler: "npm:~0.34.0"
   peerDependencies:
     react: ^19.0.0
-  checksum: 10c0/fc99655e43ab3877de82b32f19937db600e9e846bc1d2126a32d815b68c1b6f27b9a54a46caf02dd4708e0100919f69b6f340baa8877c50e4bc8fb692dbc1367
+  checksum: 10c0/6888145339b54421d1c6f67624e962dd1849d7aa3a2338ae6b8f507ea401d71cb0851ff0a350d6676c986d39be34e3a77ca075a3f7d04f85ab8a44d53e31f528
   languageName: node
   linkType: hard
 
